@@ -1,5 +1,3 @@
-### Getting Started with Composys
-
 As you embark on your journey through the world of composable NFTs on the Polygon network, this guide will provide you with all the necessary steps to get started smoothly.
 
 #### Setting Up Your Wallet
